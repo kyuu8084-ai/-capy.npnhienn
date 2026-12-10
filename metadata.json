@@ -1,0 +1,6 @@
+{
+  "name": "@nhiensushi — Bản đồ sao, Thần số học & Ý tưởng Coi bói",
+  "description": "Không gian coi bói có phí dịu dàng của @nhiensushi: đặt gói bản đồ sao, thần số học, tarot, lắc quẻ chọn gói và kho câu hỏi 15k–90k.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

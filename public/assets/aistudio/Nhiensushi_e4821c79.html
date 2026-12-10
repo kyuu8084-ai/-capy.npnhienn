@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>@idknhung — Bản đồ sao & Thần số học</title>
+<style>
+:root{
+  --pink:#df6f9c;--pink-dark:#c94f83;--pink-light:#ffe8f1;
+  --blue:#80b9c8;--yellow:#fff1b8;--ink:#51464b;--muted:#8c7e83;
+  --line:#ead5dc;--paper:#fffdfd;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;padding:28px 14px 110px;color:var(--ink);
+  font-family:"Trebuchet MS",Arial,sans-serif;
+  background:linear-gradient(135deg,#fff6f8,#fff9df 52%,#fff0f5);
+}
+.page{max-width:760px;margin:auto}
+.panel{
+  position:relative;background:rgba(255,255,255,.94);
+  border:2px solid #f0d9df;border-radius:19px;
+  padding:25px;margin:0 0 19px;box-shadow:0 5px 16px #b97f8c18;
+  overflow:hidden;
+}
+.panel:before{
+  content:"୨୧  ୨୧  ୨୧  ୨୧  ୨୧  ୨୧  ୨୧";
+  display:block;color:#d987a8;letter-spacing:9px;text-align:center;
+  background:#ffeaf2;margin:-25px -25px 22px;padding:8px 4px;
+  border-bottom:1px dashed #e8b8ca;font-size:13px;white-space:nowrap;
+}
+.hero{text-align:center;padding:30px 24px 24px;background:linear-gradient(#fff,#fff8fb)}
+.avatar{
+  width:112px;height:112px;margin:0 auto 12px;border-radius:50%;
+  display:grid;place-items:center;font-size:52px;
+  background:radial-gradient(circle,#fff 40%,#ffe3ee 42%,#e78bad 70%,#fff 72%);
+  border:4px solid white;box-shadow:0 0 0 2px #e8a1bb;
+}
+h1{margin:8px 0;color:var(--pink);font-size:clamp(32px,7vw,48px);letter-spacing:1px}
+.subtitle{color:var(--blue);font-weight:700;font-size:16px}
+.pill{
+  display:inline-block;margin-top:20px;padding:10px 23px;border-radius:30px;
+  background:var(--yellow);border:1px solid #e8d38d;font-weight:700;
+  box-shadow:0 3px 0 #eadcae;
+}
+.ticker{margin:20px -25px -25px;padding:10px 8px;background:#fff0f5;
+  color:#b66e8b;white-space:nowrap;overflow:hidden;font-size:14px}
+h2{font-size:21px;color:var(--pink);margin:0 0 16px}
+h3{font-size:15px;color:#9b7a82;margin:20px 0 10px;letter-spacing:.7px}
+.center{text-align:center}
+.intro{line-height:1.8;text-align:center;font-size:16px}
+.sample-link{
+  display:inline-block;margin:12px 0 0;padding:11px 20px;border-radius:25px;
+  color:#6c5c44;background:var(--yellow);border:1px solid #e9d89e;
+  text-decoration:none;font-weight:700
+}
+.note{background:#f3fbfd;border:1px solid #d8edf2;border-radius:18px;
+  padding:8px 15px;color:var(--blue);display:inline-block;margin-top:10px;font-size:14px}
+.rules{line-height:1.9;font-size:15px}
+.rules strong{color:#bd668b}
+.rule-icon{margin-right:7px}
+.package{
+  border:1.5px solid #e6d6db;border-radius:15px;padding:15px;margin:11px 0;
+  display:flex;gap:12px;align-items:flex-start;background:#fff;
+  transition:.2s;
+}
+.package:has(input:checked){border-color:#dc80a5;background:#fff8fb;box-shadow:0 0 0 2px #f9dce8}
+.package input{accent-color:var(--pink);width:20px;height:20px;margin:3px 0 0;flex:none}
+.package-main{flex:1}
+.package-title{font-weight:800;font-size:16px}
+.desc{color:var(--muted);font-size:14px;line-height:1.5;margin-top:5px}
+.price{font-weight:800;white-space:nowrap;background:#fffaf0;border:1px solid #e8dfc8;border-radius:20px;padding:7px 10px;font-size:14px}
+.crystal{border:1.5px solid #e6d6db;border-radius:15px;padding:15px;margin:11px 0}
+.crystal-top{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.stepper{display:flex;align-items:center;gap:15px;border:1px solid #e2cbd3;border-radius:30px;padding:5px 8px}
+.stepper button{border:0;border-radius:50%;width:32px;height:32px;font-size:20px;background:#ffe4ee;color:var(--pink-dark);cursor:pointer}
+.stepper output{min-width:18px;text-align:center;font-weight:700}
+.tag{display:inline-block;background:#fff0b8;border-radius:20px;padding:5px 12px;color:#987b35;font-weight:700;font-size:13px;margin-top:8px}
+.rush{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px;border:1.5px dashed #d8c58b;border-radius:14px;background:#fffdf3;margin-top:18px}
+.switch{position:relative;width:48px;height:27px;flex:none}
+.switch input{display:none}
+.slider{position:absolute;inset:0;border-radius:30px;background:#e7dfe2;cursor:pointer;transition:.2s}
+.slider:before{content:"";position:absolute;width:19px;height:19px;left:4px;top:4px;border-radius:50%;background:white;transition:.2s;box-shadow:0 1px 3px #0002}
+.switch input:checked+.slider{background:var(--pink)}
+.switch input:checked+.slider:before{transform:translateX(21px)}
+label.field{display:block;font-weight:700;margin:17px 0 7px}
+input[type=text],input[type=email],textarea,select{
+  width:100%;border:1.5px solid #ddcbd1;border-radius:12px;padding:13px 14px;
+  font:inherit;color:var(--ink);background:#fff;outline:none
+}
+input:focus,textarea:focus,select:focus{border-color:#dc83a7;box-shadow:0 0 0 3px #ffe8f1}
+textarea{min-height:90px;resize:vertical}
+.platforms{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.platform{border:1.5px solid #ddcbd1;border-radius:12px;padding:12px;text-align:center;cursor:pointer;font-weight:700}
+.platform input{accent-color:var(--pink)}
+.small{font-size:13px;color:var(--blue);line-height:1.5;margin-top:7px}
+.totalbar{
+ position:fixed;bottom:0;left:0;right:0;background:#fffdfdF2;backdrop-filter:blur(12px);
+ border-top:1px solid #ead8de;padding:12px max(16px,calc((100% - 710px)/2));
+ display:flex;align-items:center;justify-content:space-between;gap:14px;z-index:5
+}
+.total-label{font-size:13px;color:#88777e}.total{font-size:24px;color:var(--pink-dark);font-weight:900}
+.pay{border:0;border-radius:28px;padding:13px 23px;background:linear-gradient(120deg,#e98db1,#d75e91);color:white;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 4px 0 #c84e80}
+.pay:hover{filter:brightness(1.04);transform:translateY(-1px)}
+.disclaimer{font-size:12px;color:#a08f95;text-align:center;margin-top:16px;line-height:1.5}
+@media(max-width:520px){
+ body{padding:12px 9px 100px}.panel{padding:19px;margin-bottom:13px}
+ .panel:before{margin:-19px -19px 18px}
+ .ticker{margin:18px -19px -19px}
+ .package{padding:12px;gap:8px}.price{font-size:12px;padding:6px 8px}
+ .totalbar{padding:10px 13px}.pay{padding:12px 17px}
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="panel hero">
+    <div class="avatar" aria-label="Biểu tượng đại diện">🔮</div>
+    <h1>✦ @nhiensushi ✦</h1>
+    <div class="subtitle">♡ bản đồ sao và thần số học ♡</div>
+    <div class="pill">✦ Kim tuyến: BẬT</div>
+    <div class="ticker">✧ bản đồ sao cá nhân • cặp đôi • thần số học • dự đoán tương lai ✧ file PDF dài từ 18 trang ✧</div>
+  </section>
+
+  <section class="panel">
+    <h2 class="center">thank you! ♡</h2>
+    <p class="intro">Cảm ơn khách iu đã tin tưởng và ủng hộ <b>nhiensushi</b> nhiều ạ ✿ Chọn gói xem bên dưới, web sẽ tự tính tổng tiền và tạo thông tin thanh toán cho khách ạ ♡</p>
+    <div class="center">
+      <a class="sample-link" href="#goi-xem">📁 Xem thử các gói dịch vụ ↗</a><br>
+      <span class="note">file PDF dài từ 18 trang ✧</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 class="center">lưu ý nho nhỏ ❀</h2>
+    <div class="rules">
+      <div><span class="rule-icon">⭐</span><strong>BĐS Cá nhân:</strong> chỉ xem tính cách. Muốn xem tương lai chọn <strong>Dự đoán</strong> ✿</div>
+      <div><span class="rule-icon">⌛</span><strong>Trả file:</strong> 6–10 ngày. ☆</div>
+      <div><span class="rule-icon">💳</span><strong>Thanh toán:</strong> 100% trước nha ♡</div>
+      <div><span class="rule-icon">💌</span><strong>Liên hệ:</strong> shop người miền trung nên lúc voice hơi khó nghe , nếu có thắc mắc hay không hiểu nói  shop lại nha  ✿</div>
+    </div>
+  </section>
+
+  <section class="panel" id="goi-xem">
+    <h2>1. chọn gói xem ❀</h2>
+    <div class="note">chọn 1 hoặc nhiều gói</div>
+    <h3>☆ GÓI LẺ</h3>
+
+    <label class="package">
+      <input class="package-check" type="checkbox" data-price="69000" value="Bản đồ sao cá nhân">
+      <span class="package-main"><span class="package-title">Bản đồ sao cá nhân</span><div class="desc">Xem tính cách, tiềm năng, tình yêu & sự nghiệp</div></span>
+      <span class="price">69.000đ</span>
+    </label>
+    <label class="package">
+      <input class="package-check" type="checkbox" data-price="89000" value="Bản đồ sao cặp đôi">
+      <span class="package-main"><span class="package-title">Bản đồ sao cặp đôi</span><div class="desc">Độ tương hợp, cảm xúc & kết nối giữa 2 người</div></span>
+      <span class="price">89.000đ</span>
+    </label>
+    <label class="package">
+      <input class="package-check" type="checkbox" data-price="69000" value="Tổng quan thần số học">
+      <span class="package-main"><span class="package-title">Tổng quan thần số học</span><div class="desc">Không cần giờ sinh & nơi sinh</div></span>
+      <span class="price">69.000đ</span>
+    </label>
+
+    <div class="crystal">
+      <div class="crystal-top">
+        <div><b>🔮 Dự đoán tương lai</b><br><span class="tag">19k / câu</span></div>
+        <div class="stepper"><button type="button" id="minus" aria-label="Giảm số câu">−</button><output id="count">0</output><button type="button" id="plus" aria-label="Tăng số câu">+</button></div>
+      </div>
+      <div class="desc">Đặt riêng tối thiểu 3 câu • Kèm gói khác từ 1 câu</div>
+    </div>
+  <section class="panel">
+    <h2>2. thông tin sinh ❀</h2>
+    <div class="desc">Mục có dấu * là bắt buộc</div>
+    <label class="field">Nền tảng nhận file & @ID tài khoản *</label>
+    <div class="platforms">
+      <label class="platform"><input type="radio" name="platform" value="Instagram" checked> Instagram</label>
+      <label class="platform"><input type="radio" name="platform" value="Facebook"> facebook </label>
+    </div>
+    <input id="account" type="text" placeholder="vd: nhienusushi" required>
+    <div class="small">Shop dùng @ID này để trả file PDF và tự điền vào nội dung chuyển khoản luôn nha.</div>
+
+    <label class="field" for="email">Email nhận thông báo *</label>
+    <input id="email" type="email" placeholder="tenban@gmail.com" required>
+
+    <label class="field" for="birth">Ngày / Tháng / Năm sinh *</label>
+    <input id="birth" type="text" placeholder="DD/MM/YYYY (vd: 07/01/2003)" required>
+
+    <label class="field" for="time">Giờ sinh *</label>
+    <input id="time" type="text" placeholder="VD: 14:30 hoặc khoảng 14h - 15h" required>
+    <div class="small">Có thể ước chừng trong khoảng 1 tiếng đổ lại.</div>
+
+    <label class="field" for="place">Nơi sinh (Tỉnh / Thành phố) *</label>
+    <input id="place" type="text" placeholder="VD: TP. Hồ Chí Minh, Hà Nội..." required>
+
+    <label class="field" for="notes">Ghi chú / Phần muốn xem kỹ thêm (không bắt buộc)</label>
+    <textarea id="notes" placeholder="Bạn muốn shop tập trung phân tích điều gì?"></textarea>
+    <p class="disclaimer">Thông tin ngày, giờ và nơi sinh được dùng để lập bản đồ sao. Nội dung chiêm tinh / thần số học mang tính tham khảo và khám phá bản thân, không phải dự đoán chắc chắn.</p>
+  </section>
+</main>
+
+<div class="totalbar">
+  <div><div class="total-label">Tổng thanh toán</div><div class="total" id="total">0đ</div></div>
+  <button class="pay" id="pay">Thanh toán →</button>
+</div>
+
+<script>
+const checks=[...document.querySelectorAll('.package-check')];
+const countOut=document.getElementById('count');
+const rush=document.getElementById('rush');
+let count=0;
+const format=n=>new Intl.NumberFormat('vi-VN').format(n)+'đ';
+function hasPackage(){return checks.some(c=>c.checked)}
+function calculate(){
+  let sum=checks.reduce((s,c)=>s+(c.checked?Number(c.dataset.price):0),0);
+  sum+=count*19000;
+  if(rush.checked) sum*=2;
+  document.getElementById('total').textContent=format(sum);
+  return sum;
+}
+checks.forEach(c=>c.addEventListener('change',calculate));
+rush.addEventListener('change',calculate);
+document.getElementById('plus').addEventListener('click',()=>{count++;countOut.textContent=count;calculate()});
+document.getElementById('minus').addEventListener('click',()=>{count=Math.max(0,count-1);countOut.textContent=count;calculate()});
+document.getElementById('pay').addEventListener('click',()=>{
+  const selected=checks.filter(c=>c.checked).map(c=>c.value);
+  if(!selected.length && count===0){alert('Bạn hãy chọn ít nhất một gói dịch vụ nha ♡');return}
+  if(count>0 && count<3 && !hasPackage()){alert('Dự đoán đặt riêng cần tối thiểu 3 câu nha ♡');return}
+  const required=['account','email','birth','time','place'];
+  for(const id of required){const el=document.getElementById(id);if(!el.value.trim()||!el.checkValidity()){el.focus();alert('Bạn vui lòng điền đầy đủ và đúng thông tin có dấu * nha.');return}}
+  const platform=document.querySelector('input[name="platform"]:checked').value;
+  const total=calculate();
+  const details=[
+    'ĐƠN ĐẶT DỊCH VỤ — @idknhung',
+    'Gói đã chọn: '+(selected.join(', ')||''),
+    'Số câu dự đoán: '+count,
+    'Xem gấp 24h: '+(rush.checked?'Có':'Không'),
+    'Nền tảng: '+platform,
+    'Tài khoản: '+document.getElementById('account').value,
+    'Email: '+document.getElementById('email').value,
+    'Ngày sinh: '+document.getElementById('birth').value,
+    'Giờ sinh: '+document.getElementById('time').value,
+    'Nơi sinh: '+document.getElementById('place').value,
+    'Ghi chú: '+document.getElementById('notes').value,
+    'Tổng tiền: '+format(total)
+  ].join('\n');
+  alert('Thông tin đơn hàng của bạn:\n\n'+details+'\n\nĐây là bản demo: vui lòng kết nối cổng thanh toán / form nhận đơn trước khi sử dụng thực tế.');
+});
+</script>
+</body>
+</html>

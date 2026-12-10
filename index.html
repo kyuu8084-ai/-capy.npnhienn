@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          if (
+            event &&
+            typeof event.filename === 'string' &&
+            event.filename.indexOf('chrome-extension://') === 0
+          ) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        },
+        true
+      );
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@_capy.npnhien_ — Bản đồ sao, Thần số học & Ý tưởng Coi bói</title>
+    <meta
+      name="description"
+      content="Không gian coi bói có phí dịu dàng của @_capy.npnhien_: đặt gói bản đồ sao, thần số học, tarot, lắc quẻ chọn gói và kho câu hỏi 15k–90k."
+    />
+    <meta property="og:title" content="@_capy.npnhien_ — Bản đồ sao, Thần số học & Ý tưởng Coi bói" />
+    <meta
+      property="og:description"
+      content="Không gian coi bói có phí dịu dàng của @_capy.npnhien_: đặt gói bản đồ sao, thần số học, tarot, lắc quẻ chọn gói và kho câu hỏi 15k–90k."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
