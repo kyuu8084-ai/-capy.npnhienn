@@ -38,8 +38,8 @@ export const HomeSection: React.FC<HomeSectionProps> = ({
           </p>
 
           <h1 className="mt-3 max-w-2xl text-4xl font-bold leading-tight tracking-tight text-[#4d363d] sm:text-5xl text-balance">
-            Góc nhỏ dịu dàng của <span className="text-[#c94f83]">@_capy.npnhien_</span> — Bản đồ sao,
-            Thần số học &amp; Tarot
+            Góc nhỏ dịu dàng của <span className="text-[#c94f83]">@_capy.npnhien_</span> — Bản đồ sao
+            &amp; Thần số học
           </h1>
 
           <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-[#6b4f58]">

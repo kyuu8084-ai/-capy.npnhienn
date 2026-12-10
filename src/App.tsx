@@ -182,10 +182,10 @@ export default function App() {
           <p>
             Instagram chính thức:{' '}
             <span className="text-sm font-extrabold text-[#c94f83]">@_capy.npnhien_</span> — Bản đồ
-            sao, Thần số học &amp; Tarot Capybara hồng
+            sao &amp; Thần số học Capybara hồng
           </p>
           <p>
-            Nội dung chiêm tinh, thần số học và tarot mang tính tham khảo, lắng nghe bản thân.
+            Nội dung chiêm tinh và thần số học mang tính tham khảo, lắng nghe bản thân.
           </p>
         </div>
       </footer>

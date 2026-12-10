@@ -125,7 +125,7 @@ export const BookingSection: React.FC<BookingSectionProps> = ({
     }
 
     if (!time.trim()) {
-      setFormError('Vui lòng nhập giờ sinh (hoặc bấm "Chưa rõ giờ sinh?" nếu bạn xem Thần số học/Tarot).');
+      setFormError('Vui lòng nhập giờ sinh (hoặc bấm "Chưa rõ giờ sinh?" nếu bạn xem Thần số học).');
       return;
     }
 
