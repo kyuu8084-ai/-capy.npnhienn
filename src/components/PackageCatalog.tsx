@@ -270,7 +270,7 @@ export const PackageCatalog: React.FC<PackageCatalogProps> = ({
                 <span>Ưu tiên trả kết quả gấp trong 24 giờ</span>
               </h2>
               <p className="mt-1.5 text-sm leading-relaxed text-[#6b4f58]">
-                Nếu cần gấp trong 24h thay vì chờ 6–10 ngày theo lịch thường, bạn bật nút này để
+                Nếu cần gấp trong 24h thay vì chờ 2–3 ngày theo lịch thường, bạn bật nút này để
                 shop ưu tiên làm ngay nha.
               </p>
             </div>

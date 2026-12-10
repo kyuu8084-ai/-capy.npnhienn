@@ -15,7 +15,7 @@ import { PACKAGES } from './data/divinationData';
 const STORAGE_KEY = 'nhiensushi_orders_v2';
 
 export interface CustomerInfoState {
-  platform: 'Instagram' | 'Facebook' | 'TikTok';
+  platform: 'Instagram';
   account: string;
   replyFormat: 'voice' | 'text';
   birth: string;

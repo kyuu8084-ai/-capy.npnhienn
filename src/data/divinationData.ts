@@ -24,7 +24,7 @@ export const PACKAGES: DivinationPackage[] = [
     name: 'Bản đồ sao cá nhân (Natal Chart) theo chủ đề',
     subtitle: 'Năng lực · Điểm mạnh · Điểm yếu · Tình yêu · Sức hút · Sự nghiệp · Nghiệp quả',
     price: 50000,
-    deliveryTime: '6–10 ngày',
+    deliveryTime: '2–3 ngày',
     pagesInfo: 'Voice hoặc Đọc tin nhắn chi tiết',
     requiresBirthTime: true,
     description:
@@ -45,7 +45,7 @@ export const PACKAGES: DivinationPackage[] = [
     name: 'Bản đồ sao đôi (Synastry Chart)',
     subtitle: 'Cảm xúc hai người · Tiềm năng mối quan hệ · Lưu ý cần tránh khi yêu',
     price: 70000,
-    deliveryTime: '6–10 ngày',
+    deliveryTime: '2–3 ngày',
     pagesInfo: 'Voice hoặc Tin nhắn chuyên sâu',
     requiresBirthTime: true,
     description:
@@ -66,7 +66,7 @@ export const PACKAGES: DivinationPackage[] = [
     name: 'Bản đồ sao đôi (Composite Chart)',
     subtitle: 'Một loại khác của bản đồ sao đôi · Năng lượng chung của mối quan hệ',
     price: 70000,
-    deliveryTime: '6–10 ngày',
+    deliveryTime: '2–3 ngày',
     pagesInfo: 'Voice hoặc Tin nhắn chuyên sâu',
     requiresBirthTime: true,
     description:
@@ -129,7 +129,7 @@ export const PACKAGES: DivinationPackage[] = [
     subtitle: 'Tiết kiệm ngay 10.000đ so với đặt lẻ (100k → 90k)',
     price: 90000,
     originalPrice: 100000,
-    deliveryTime: '6–10 ngày',
+    deliveryTime: '2–3 ngày',
     pagesInfo: 'Voice hoặc Tin nhắn 2 bộ môn',
     requiresBirthTime: true,
     description:
@@ -556,7 +556,7 @@ export const CAPYBARA_FORTUNES: CapybaraFortune[] = [
     whyThisPackage:
       'Phù hợp khi bạn muốn biết điểm mạnh, điểm yếu, sức hút tự nhiên, tình yêu, sự nghiệp và nghiệp quả cá nhân.',
     paidDeliverable:
-      'Luận giải riêng bằng Voice hoặc Đọc tin nhắn theo chủ đề bạn chọn (trả 6–10 ngày hoặc gấp 24h).',
+      'Luận giải riêng bằng Voice hoặc Đọc tin nhắn theo chủ đề bạn chọn (trả 2–3 ngày hoặc gấp 24h).',
     capyMood: 'Capy lắc ra tín hiệu Bản đồ sao cá nhân 50k nè ♡',
   },
   {
@@ -569,7 +569,7 @@ export const CAPYBARA_FORTUNES: CapybaraFortune[] = [
     whyThisPackage:
       'Dành riêng cho bạn đang tìm hiểu crush hoặc yêu nhau và muốn soi kỹ cảm xúc thật cùng lưu ý cần tránh.',
     paidDeliverable:
-      'Phân tích tương tác 2 lá số chi tiết qua Voice hoặc Đọc tin nhắn (trả 6–10 ngày hoặc gấp 24h).',
+      'Phân tích tương tác 2 lá số chi tiết qua Voice hoặc Đọc tin nhắn (trả 2–3 ngày hoặc gấp 24h).',
     capyMood: 'Ống quẻ gọi tên gói Bản đồ sao đôi Synastry 70k nha!',
   },
   {
@@ -582,7 +582,7 @@ export const CAPYBARA_FORTUNES: CapybaraFortune[] = [
     whyThisPackage:
       'Xem bức tranh chung khi hai bạn ở bên nhau: mục đích đồng hành, cách nuôi dưỡng cảm xúc và bài học trưởng thành cùng nhau.',
     paidDeliverable:
-      'Luận giải chuyên sâu bản đồ Composite qua Voice hoặc Đọc tin nhắn (trả 6–10 ngày hoặc gấp 24h).',
+      'Luận giải chuyên sâu bản đồ Composite qua Voice hoặc Đọc tin nhắn (trả 2–3 ngày hoặc gấp 24h).',
     capyMood: 'Capy lắc ra gói Composite 70k siêu sâu sắc cho cặp đôi nè!',
   },
   {

@@ -214,9 +214,8 @@ export const HomeSection: React.FC<HomeSectionProps> = ({
               Nhập sẵn thông tin sinh &amp; @ID nhận kết quả
             </h2>
             <p className="mt-1 text-sm text-[#6b4f58]">
-              Chỉ cần @ID tài khoản (Instagram / Facebook / TikTok), ngày giờ nơi sinh và tick chọn
-              trả lời bằng Voice hoặc Đọc tin nhắn — thông tin sẽ tự đồng bộ sang mục Đặt lịch luôn
-              nha ♡
+              Chỉ cần @ID tài khoản Instagram, ngày giờ nơi sinh và tick chọn trả lời bằng Voice hoặc
+              Đọc tin nhắn — thông tin sẽ tự đồng bộ sang mục Đặt lịch luôn nha ♡
             </p>
           </div>
           <button
@@ -231,7 +230,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <label htmlFor="home-account" className="block text-xs font-bold text-[#4d363d]">
-              @ID Instagram / FB của bạn
+              @ID Instagram của bạn
             </label>
             <input
               id="home-account"
@@ -402,7 +401,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({
             <p className="font-mono-num text-xs font-bold text-[#c94f83]">Bước 02</p>
             <h3 className="mt-1 text-base font-bold text-[#4d363d]">Điền thông tin &amp; IG</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-[#6c525b]">
-              Chỉ cần @ID tài khoản mạng xã hội của bạn cùng ngày, giờ và nơi sinh.
+              Chỉ cần @ID Instagram của bạn cùng ngày, giờ và nơi sinh.
             </p>
           </div>
 
@@ -420,7 +419,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({
             <p className="font-mono-num text-xs font-bold text-[#c94f83]">Bước 04</p>
             <h3 className="mt-1 text-base font-bold text-[#4d363d]">Nhận Voice / Tin nhắn &amp; hỏi lại</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-[#6c525b]">
-              Trả kết quả 6–10 ngày (hoặc 24h nếu chọn gấp) theo đúng cách Voice hoặc Đọc tin nhắn
+              Trả kết quả 2–3 ngày (hoặc 24h nếu chọn gấp) theo đúng cách Voice hoặc Đọc tin nhắn
               bạn đã tick. Nếu nghe voice có đoạn chưa rõ cứ nhắn lại cho shop giải thích thêm nha.
             </p>
           </div>

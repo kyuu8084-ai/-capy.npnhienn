@@ -115,7 +115,7 @@ export const BookingSection: React.FC<BookingSectionProps> = ({
     }
 
     if (!account.trim()) {
-      setFormError('Vui lòng nhập @ID tài khoản của bạn để shop gửi phần trả lời qua nhé.');
+      setFormError('Vui lòng nhập @ID Instagram của bạn để shop gửi phần trả lời qua nhé.');
       return;
     }
 
@@ -237,29 +237,17 @@ export const BookingSection: React.FC<BookingSectionProps> = ({
           </h1>
           <p className="mt-1.5 text-sm text-[#765b64]">
             Các mục có dấu * là bắt buộc. Shop sẽ liên hệ &amp; trả lời trực tiếp bằng Voice hoặc
-            Đọc tin nhắn qua tài khoản mạng xã hội của bạn.
+            Đọc tin nhắn qua tài khoản Instagram của bạn.
           </p>
 
           <form onSubmit={handleSubmit} className="mt-6 space-y-5" noValidate>
             <div>
               <span className="block text-sm font-semibold text-[#4d363d]">
-                Nền tảng bạn dùng để nhận kết quả *
+                Nền tảng nhận kết quả
               </span>
-              <div className="mt-2 grid grid-cols-3 gap-2.5">
-                {(['Instagram', 'Facebook', 'TikTok'] as const).map((item) => (
-                  <button
-                    key={item}
-                    type="button"
-                    onClick={() => onChangeCustomerInfo((prev) => ({ ...prev, platform: item }))}
-                    className={`rounded-xl border px-3 py-2.5 text-sm font-bold transition-colors cursor-pointer ${
-                      platform === item
-                        ? 'border-[#c94f83] bg-[#fff2f7] text-[#c94f83]'
-                        : 'border-[#e7cdd6] bg-white text-[#5d4850] hover:border-[#d3a7b7]'
-                    }`}
-                  >
-                    {item}
-                  </button>
-                ))}
+              <div className="mt-2 inline-flex items-center gap-2 rounded-xl border border-[#c94f83] bg-[#fff2f7] px-4 py-2.5 text-sm font-bold text-[#c94f83]">
+                <Instagram className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span>Instagram</span>
               </div>
             </div>
 
@@ -327,7 +315,7 @@ export const BookingSection: React.FC<BookingSectionProps> = ({
                 htmlFor="booking-account"
                 className="block text-sm font-semibold text-[#4d363d]"
               >
-                Tên tài khoản / @ID {platform} của bạn *
+                Tên tài khoản / @ID Instagram của bạn *
               </label>
               <input
                 id="booking-account"
@@ -521,7 +509,7 @@ export const BookingSection: React.FC<BookingSectionProps> = ({
               </li>
               <li>
                 <span className="font-bold text-[#c94f83]">Trả kết quả (Voice / Đọc tin nhắn):</span>{' '}
-                6–10 ngày (hoặc gấp 24h) theo đúng cách bạn đã tick chọn. Nếu nghe voice chưa rõ
+                2–3 ngày (hoặc gấp 24h) theo đúng cách bạn đã tick chọn. Nếu nghe voice chưa rõ
                 đoạn nào cứ nhắn shop giải thích lại nha ✿
               </li>
             </ul>
